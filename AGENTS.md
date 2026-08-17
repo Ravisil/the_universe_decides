@@ -20,6 +20,7 @@ Current CI-relevant paths:
 - `pubspec.lock`
 - `analysis_options.yaml`
 - `l10n.yaml`
+- `flutter_native_splash.yaml`
 
 Do not make documentation-only changes trigger Flutter CI. This includes changes limited to `README.md`, `docs/**`, `CHANGELOG.xml`, agent instructions, or unrelated YAML files.
 
