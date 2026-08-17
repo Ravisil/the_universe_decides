@@ -1,0 +1,28 @@
+name: oraculo_cigano
+description: "Oráculo Cigano — leituras das 36 cartas com entropia do RANDOM.ORG e numerologia do consulente."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.0.0
+  http: ^1.6.0
+  shared_preferences: ^2.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/deck/cigano_deck.json
+    - assets/cards/modern/
+    - assets/cards/classic/

@@ -16,6 +16,11 @@ analyzer:
     - windows/**
     - macos/**
     - linux/**
+    # oraculo_cigano/ is a separate Flutter package with its own pubspec and
+    # its own analysis_options. Analysing it from here cannot resolve its
+    # package: imports, so it must be excluded or `flutter analyze` fails on a
+    # project this one does not build.
+    - oraculo_cigano/**
 include: package:flutter_lints/flutter.yaml
 
 linter:
